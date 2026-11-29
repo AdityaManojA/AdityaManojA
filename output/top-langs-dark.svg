@@ -11,45 +11,45 @@
   <text x="24" y="38" class="title">Most Used Languages</text>
   <clipPath id="bar"><rect x="24" y="58" width="372" height="10" rx="5"/></clipPath>
   <rect x="24" y="58" width="372" height="10" rx="5" fill="#21262d"/>
-  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="175.02" height="10" fill="#3572A5"/><rect x="199.02" y="58" width="134.46" height="10" fill="#e34c26"/><rect x="333.48" y="58" width="43.94" height="10" fill="#f1e05a"/><rect x="377.41" y="58" width="10.12" height="10" fill="#563d7c"/><rect x="387.54" y="58" width="5.52" height="10" fill="#3178c6"/><rect x="393.06" y="58" width="0.62" height="10" fill="#8b949e"/><rect x="393.67" y="58" width="0.61" height="10" fill="#F05138"/><rect x="394.29" y="58" width="1.71" height="10" fill="#f34b7d"/></g>
+  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="169.69" height="10" fill="#3572A5"/><rect x="193.69" y="58" width="135.26" height="10" fill="#e34c26"/><rect x="328.96" y="58" width="42.55" height="10" fill="#f1e05a"/><rect x="371.50" y="58" width="9.82" height="10" fill="#563d7c"/><rect x="381.32" y="58" width="6.34" height="10" fill="#dea584"/><rect x="387.66" y="58" width="5.35" height="10" fill="#3178c6"/><rect x="393.01" y="58" width="0.60" height="10" fill="#8b949e"/><rect x="393.60" y="58" width="2.40" height="10" fill="#F05138"/></g>
   <g class="item" style="animation-delay:150ms" transform="translate(24,98)">
       <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
       <text x="16" y="0" class="lang">Python</text>
-      <text x="174" y="0" class="pct" text-anchor="end">47.0%</text>
+      <text x="174" y="0" class="pct" text-anchor="end">45.6%</text>
     </g>
 <g class="item" style="animation-delay:230ms" transform="translate(210,98)">
       <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
       <text x="16" y="0" class="lang">HTML</text>
-      <text x="174" y="0" class="pct" text-anchor="end">36.1%</text>
+      <text x="174" y="0" class="pct" text-anchor="end">36.4%</text>
     </g>
 <g class="item" style="animation-delay:310ms" transform="translate(24,124)">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
       <text x="16" y="0" class="lang">JavaScript</text>
-      <text x="174" y="0" class="pct" text-anchor="end">11.8%</text>
+      <text x="174" y="0" class="pct" text-anchor="end">11.4%</text>
     </g>
 <g class="item" style="animation-delay:390ms" transform="translate(210,124)">
       <circle cx="5" cy="-4" r="5" fill="#563d7c"/>
       <text x="16" y="0" class="lang">CSS</text>
-      <text x="174" y="0" class="pct" text-anchor="end">2.7%</text>
+      <text x="174" y="0" class="pct" text-anchor="end">2.6%</text>
     </g>
 <g class="item" style="animation-delay:470ms" transform="translate(24,150)">
-      <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-      <text x="16" y="0" class="lang">TypeScript</text>
-      <text x="174" y="0" class="pct" text-anchor="end">1.5%</text>
+      <circle cx="5" cy="-4" r="5" fill="#dea584"/>
+      <text x="16" y="0" class="lang">Rust</text>
+      <text x="174" y="0" class="pct" text-anchor="end">1.7%</text>
     </g>
 <g class="item" style="animation-delay:550ms" transform="translate(210,150)">
+      <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+      <text x="16" y="0" class="lang">TypeScript</text>
+      <text x="174" y="0" class="pct" text-anchor="end">1.4%</text>
+    </g>
+<g class="item" style="animation-delay:630ms" transform="translate(24,176)">
       <circle cx="5" cy="-4" r="5" fill="#8b949e"/>
       <text x="16" y="0" class="lang">PLpgSQL</text>
       <text x="174" y="0" class="pct" text-anchor="end">0.2%</text>
     </g>
-<g class="item" style="animation-delay:630ms" transform="translate(24,176)">
+<g class="item" style="animation-delay:710ms" transform="translate(210,176)">
       <circle cx="5" cy="-4" r="5" fill="#F05138"/>
       <text x="16" y="0" class="lang">Swift</text>
-      <text x="174" y="0" class="pct" text-anchor="end">0.2%</text>
-    </g>
-<g class="item" style="animation-delay:710ms" transform="translate(210,176)">
-      <circle cx="5" cy="-4" r="5" fill="#f34b7d"/>
-      <text x="16" y="0" class="lang">C++</text>
       <text x="174" y="0" class="pct" text-anchor="end">0.2%</text>
     </g>
 </svg>
